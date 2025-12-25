@@ -485,5 +485,4 @@ MIT © Aryan Patankar
 
 - [GitHub Repository](https://github.com/AryanPatankar27/aeolens)
 - [npm Package](https://www.npmjs.com/package/aeo-lens)
-- [Chrome Extension](https://github.com/AryanPatankar27/aeolens/tree/main/aeo-lens)
-- [Report Issues](https://github.com/AryanPatankar27/aeolens-extension/issues)
+
