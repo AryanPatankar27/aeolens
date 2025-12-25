@@ -1,0 +1,17 @@
+How to Prepare for DSA: Zero to Hero Guide
+
+Learning Data Structures and Algorithms is essential for most software engineering interviews. Many companies require strong DSA skills, and various algorithms are tested during the interview process.
+
+I have created some mental models which will help you to solve a problem. Every problem which is given to you by some website can be solved using these techniques.
+
+You cannot solve a Graph problem if you don't have any idea about Graphs. It requires significant effort to master these concepts. They are important for your career.
+
+The key steps are:
+1. Learn Object Oriented Programming along with DSA
+2. Study Math concepts like Factors, Primes, and Modulo Arithmetic
+3. Practice Array and String problems
+4. Master Linked Lists and Trees
+
+Then learn about various algorithms which are used in that Data Structure. This will help you understand the patterns better.
+
+Remember that consistent practice is the key to success. Many developers have improved their skills by following this approach.
